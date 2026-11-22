@@ -12,7 +12,7 @@ const About = () => {
         <div className="about-text">
           <h1>Neel Munot</h1>
           <p>
-            I am a passionate engineer specializing in Cybersecurity, Cloud Computing, and Web Development.
+            I am a passionate engineer specializing in Cybersecurity, Cloud Computing, and AI Red Teaming.
             I have hands-on experience with various cloud platforms like GCP, security tools, and programming
             languages. My goal is to enhance security standards and contribute to impactful projects while
             continuously learning and growing in the field.
