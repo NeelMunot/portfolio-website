@@ -1,4 +1,5 @@
-import { Briefcase, Calendar, MapPin } from 'lucide-react';
+import { useEffect, useState, type SyntheticEvent } from 'react';
+import { Briefcase, Calendar, CheckCircle2, ChevronRight, ChevronsUpDown, MapPin } from 'lucide-react';
 import { experiences } from '../data/portfolio';
 import { EvidenceCallout, getEvidenceCardClasses } from './EvidenceCallout';
 
@@ -15,110 +16,187 @@ export function Experience({
   pulsingId,
   onSelectSkill,
 }: ExperienceProps) {
+  const [openIds, setOpenIds] = useState<Set<string>>(() => new Set());
+
+  const allExpanded = experiences.length > 0 && openIds.size === experiences.length;
+
+  useEffect(() => {
+    if (!pulsingId) return;
+    if (!experiences.some((exp) => exp.id === pulsingId)) return;
+
+    setOpenIds((prev) => {
+      if (prev.has(pulsingId)) return prev;
+      const next = new Set(prev);
+      next.add(pulsingId);
+      return next;
+    });
+  }, [pulsingId]);
+
+  const handleToggleAll = () => {
+    if (allExpanded) {
+      setOpenIds(new Set());
+    } else {
+      setOpenIds(new Set(experiences.map((exp) => exp.id)));
+    }
+  };
+
+  const handleDetailsToggle = (id: string, event: SyntheticEvent<HTMLDetailsElement>) => {
+    const isNowOpen = event.currentTarget.open;
+    setOpenIds((prev) => {
+      const hasId = prev.has(id);
+      if (isNowOpen === hasId) return prev;
+      const next = new Set(prev);
+      if (isNowOpen) {
+        next.add(id);
+      } else {
+        next.delete(id);
+      }
+      return next;
+    });
+  };
+
   return (
     <section
       id="experience"
       tabIndex={-1}
+      aria-labelledby="experience-heading"
       className="border-b border-[var(--border-subtle)] py-16 sm:py-20"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-cyan)]">
-          Career &amp; Security Impact
-        </p>
-        <h2 className="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
-          Work Experience &amp; Internships
-        </h2>
-        <p className="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
-          Key impact, disclosures, and architecture decisions surfaced upfront—click any skill tag
-          to trace all related evidence.
-        </p>
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-cyan)]">
+              Career &amp; Security Impact
+            </p>
+            <h2
+              id="experience-heading"
+              className="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl"
+            >
+              Work Experience &amp; Internships
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
+              Select any role to expand responsibilities, security disclosures, and linked skill
+              tags.
+            </p>
+          </div>
 
-        <div className="mt-8 space-y-5">
+          <button
+            type="button"
+            aria-expanded={allExpanded}
+            onClick={handleToggleAll}
+            className="inline-flex cursor-pointer items-center gap-1.5 self-start rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs font-medium text-[var(--text-secondary)] transition-colors hover:border-[var(--accent-cyan)] hover:text-[var(--text-primary)]"
+          >
+            <ChevronsUpDown className="h-3.5 w-3.5 text-[var(--accent-cyan)]" aria-hidden="true" />
+            <span>{allExpanded ? 'Collapse all' : 'Expand all'}</span>
+          </button>
+        </div>
+
+        <div className="mt-8 space-y-3">
           {experiences.map((exp) => {
             const isMatched = matchedIds.has(exp.id);
             const isPulsing = pulsingId === exp.id;
+            const isOpen = openIds.has(exp.id);
 
             return (
-              <article
+              <details
                 key={exp.id}
                 id={exp.id}
                 data-evidence-id={exp.id}
-                className={`${getEvidenceCardClasses(isMatched, isPulsing)} p-6`}
+                open={isOpen}
+                onToggle={(e) => handleDetailsToggle(exp.id, e)}
+                className={`experience-details ${getEvidenceCardClasses(isMatched, isPulsing)}`}
               >
-                <EvidenceCallout activeSkill={activeSkill} targetId={exp.id} />
-
-                <div className="flex flex-col justify-between gap-3 border-b border-[var(--border-subtle)] pb-4 sm:flex-row sm:items-start">
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center gap-1 rounded-md border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--accent-emerald)]">
-                        <Briefcase className="h-3 w-3" aria-hidden="true" />
-                        {exp.kind}
-                      </span>
-                      <h3 className="text-lg font-bold text-[var(--text-primary)]">{exp.role}</h3>
+                <summary className="flex flex-col justify-between gap-3 rounded-2xl px-5 py-4 transition-colors hover:bg-[var(--bg-elevated)]/50 sm:flex-row sm:items-center">
+                  <div className="flex items-start gap-3">
+                    <ChevronRight
+                      className="experience-chevron mt-1 h-4 w-4 shrink-0 text-[var(--accent-cyan)]"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="text-base font-bold text-[var(--text-primary)] sm:text-lg">
+                          {exp.role}
+                        </span>
+                        <span className="inline-flex items-center gap-1 rounded-md border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--accent-emerald)]">
+                          <Briefcase className="h-3 w-3" aria-hidden="true" />
+                          {exp.kind}
+                        </span>
+                        {isMatched && !isOpen && activeSkill && (
+                          <span className="inline-flex items-center gap-1 rounded-md border border-[var(--accent-cyan-border)] bg-[var(--accent-cyan-bg)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--accent-cyan)]">
+                            <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+                            Proof: {activeSkill}
+                          </span>
+                        )}
+                      </div>
+                      <div className="mt-0.5 text-sm font-semibold text-[var(--accent-cyan)]">
+                        {exp.organization}
+                      </div>
                     </div>
-                    <p className="mt-1 text-sm font-semibold text-[var(--accent-cyan)]">
-                      {exp.organization}
-                    </p>
                   </div>
 
-                  <div className="flex flex-col items-start gap-1 font-mono text-xs text-[var(--text-muted)] sm:items-end">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 pl-7 font-mono text-xs text-[var(--text-muted)] sm:flex-col sm:items-end sm:gap-1 sm:pl-0">
                     <span className="inline-flex items-center gap-1.5">
                       <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
                       {exp.duration}
                     </span>
-                    {exp.secondaryDuration && (
-                      <span className="text-[11px] text-[var(--text-muted)]">
-                        {exp.secondaryDuration}
-                      </span>
-                    )}
                     <span className="inline-flex items-center gap-1.5">
                       <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                       {exp.location}
                     </span>
                   </div>
+                </summary>
+
+                <div className="border-t border-[var(--border-subtle)] px-5 pb-5 pt-4">
+                  <EvidenceCallout activeSkill={activeSkill} targetId={exp.id} />
+
+                  {exp.secondaryDuration && (
+                    <p className="mb-3 font-mono text-xs text-[var(--text-muted)]">
+                      {exp.secondaryDuration}
+                    </p>
+                  )}
+
+                  <p className="text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {exp.summary}
+                  </p>
+
+                  <ul className="mt-4 space-y-2.5 text-sm text-[var(--text-secondary)]">
+                    {exp.highlights.map((item) => (
+                      <li key={item.label} className="flex items-start gap-2.5">
+                        <span
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-cyan)]"
+                          aria-hidden="true"
+                        />
+                        <span>
+                          <strong className="font-semibold text-[var(--text-primary)]">
+                            {item.label}:
+                          </strong>{' '}
+                          {item.detail}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <div className="mt-5 flex flex-wrap gap-1.5">
+                    {exp.skills.map((skill) => {
+                      const isActive = activeSkill === skill;
+                      return (
+                        <button
+                          key={skill}
+                          type="button"
+                          onClick={() => onSelectSkill(skill)}
+                          className={`cursor-pointer rounded-md border px-2 py-1 font-mono text-[11px] font-medium transition-colors ${
+                            isActive
+                              ? 'border-[var(--accent-cyan)] bg-[var(--accent-cyan-bg)] text-[var(--accent-cyan)]'
+                              : 'border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                          }`}
+                        >
+                          {skill}
+                        </button>
+                      );
+                    })}
+                  </div>
                 </div>
-
-                <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)]">
-                  {exp.summary}
-                </p>
-
-                <ul className="mt-4 space-y-2.5 text-sm text-[var(--text-secondary)]">
-                  {exp.highlights.map((item) => (
-                    <li key={item.label} className="flex items-start gap-2.5">
-                      <span
-                        className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-cyan)]"
-                        aria-hidden="true"
-                      />
-                      <span>
-                        <strong className="font-semibold text-[var(--text-primary)]">
-                          {item.label}:
-                        </strong>{' '}
-                        {item.detail}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="mt-5 flex flex-wrap gap-1.5">
-                  {exp.skills.map((skill) => {
-                    const isActive = activeSkill === skill;
-                    return (
-                      <button
-                        key={skill}
-                        type="button"
-                        onClick={() => onSelectSkill(skill)}
-                        className={`cursor-pointer rounded-md border px-2 py-1 font-mono text-[11px] font-medium transition-colors ${
-                          isActive
-                            ? 'border-[var(--accent-cyan)] bg-[var(--accent-cyan-bg)] text-[var(--accent-cyan)]'
-                            : 'border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
-                        }`}
-                      >
-                        {skill}
-                      </button>
-                    );
-                  })}
-                </div>
-              </article>
+              </details>
             );
           })}
         </div>
@@ -126,4 +204,3 @@ export function Experience({
     </section>
   );
 }
-
