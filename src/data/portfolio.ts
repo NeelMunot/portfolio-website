@@ -17,12 +17,12 @@ export const profile = {
   objective:
     'Information Security Engineer conducting VAPT across Web APIs, enterprise networks, and generative AI interfaces—combining offensive AI security with cloud architecture and peer-reviewed AI research toward secure-by-design agentic systems.',
   email: 'neel1.munot@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/neel-munot-965672229/',
+  linkedin: 'https://www.linkedin.com/in/neel-munot/',
   github: 'https://github.com/NeelMunot',
   location: 'India',
   metrics: [
     { value: 'Top 50', label: 'TCS Hackquest S9 (National)' },
-    { value: '15,000+', label: 'FinTech Users Protected via PII Disclosure' },
+    { value: '1,200+', label: 'Rural Students Onboarded (NGO App)' },
     { value: '3 Papers', label: 'Springer LNNS (Top 20%), IEEE & Sentinel-2' },
     { value: '8 Certs', label: 'GCP PCA, CEH v12, Anthropic, AWS & Azure' },
   ],
@@ -35,19 +35,19 @@ export const experiences: ExperienceItem[] = [
     organization: 'Tata Consultancy Services (TCS)',
     kind: 'Full-Time',
     duration: 'Nov 2025 – Present',
-    location: 'India',
+    location: 'Pune, India',
     summary:
       'Lead offensive security engagements across FinTech Web APIs, enterprise networks, and LLM/Chatbot surfaces while building GenAI-augmented VAPT workflows.',
     highlights: [
       {
         label: 'VAPT & Offensive AI Security',
         detail:
-          'Lead VAPT across FinTech Web APIs, internal/external network infrastructure, and generative AI interfaces (LLMs & Chatbots) adhering to OWASP WSTG and Web/API/LLM Top 10 benchmarks.',
+          'Lead VAPT across FinTech Web APIs, internal/external networks, cloud infrastructure, and generative AI interfaces (LLMs & Chatbots) using Burp Suite, Nessus, Nmap, Nuclei, SQLmap, Ffuf, Dirbuster, and Wireshark against OWASP WSTG and Web/API/LLM Top 10 benchmarks.',
       },
       {
         label: 'GenAI Offensive Automation',
         detail:
-          'Integrate generative AI models into offensive security workflows to automate test case generation, analyze attack outputs, and build automated VAPT reporting scripts.',
+          'Integrate generative AI models (Gemini Enterprise) into offensive security workflows to automate test case generation, analyze attack outputs, and build custom Google Sheets execution scripts that accelerate factual VAPT reporting.',
       },
       {
         label: 'Vulnerability Management Lifecycle',
@@ -79,6 +79,9 @@ export const experiences: ExperienceItem[] = [
       'Metasploit',
       'Nuclei',
       'Postman',
+      'Wireshark',
+      'SQLmap',
+      'Ffuf & Dirbuster',
       'Python',
       'Bash/Shell Scripting',
     ],
@@ -90,7 +93,7 @@ export const experiences: ExperienceItem[] = [
     kind: 'Internship',
     duration: 'Jul 2025 – Sep 2025',
     secondaryDuration: 'Early Foundation Internship: Sep – Dec 2021',
-    location: 'Remote / India',
+    location: 'Pune, India',
     summary:
       'Implemented core machine learning models, studied Generative Adversarial Networks (GANs), and benchmarked algorithmic pipelines on real-world datasets.',
     highlights: [
@@ -120,7 +123,12 @@ export const experiences: ExperienceItem[] = [
       {
         label: 'OWASP Top 10 Web App VAPT',
         detail:
-          'Audited commercial FinTech endpoints using Burp Suite, Nmap, and Recon-ng to uncover authentication bypasses, broken access control, and injection vectors.',
+          'Audited commercial FinTech endpoints against OWASP Top 10 vulnerabilities to uncover authentication bypasses, broken access control, and injection vectors.',
+      },
+      {
+        label: 'Security Tooling & Reporting',
+        detail:
+          'Executed offensive testing workflows using Burp Suite, Nmap, and Recon-ng and prepared severity-ranked remediation reports.',
       },
     ],
     skills: [
@@ -189,6 +197,7 @@ export const researchPapers: ResearchPaper[] = [
     title: 'Enhancing Data Visualization Interpretation through Fine-Tuned VLMs: A Comparative Analysis',
     venue: '2025 IEEE International Conference on Contemporary Computing and Communications (InC4)',
     status: 'Published — IEEE Xplore',
+    url: 'https://ieeexplore.ieee.org/abstract/document/11256197',
     authors: [
       'Mohit Kulkarni',
       'Neel Sachin Munot',

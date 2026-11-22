@@ -50,6 +50,7 @@ export interface ResearchPaper {
   title: string;
   venue: string;
   status: 'Accepted — Top 20%' | 'Published — IEEE Xplore' | 'Manuscript in Preparation';
+  url?: string;
   authors: string[];
   summary: string;
   metrics: string[];

@@ -792,6 +792,15 @@ export const skills: SkillItem[] = [
     category: 'Tools',
     evidence: [
       {
+        targetId: 'exp-tcs',
+        sectionId: 'experience',
+        kind: 'experience',
+        label: 'Tata Consultancy Services (TCS)',
+        subtitle: 'Enterprise Traffic Inspection',
+        context:
+          'Inspect network packets and protocol exchanges during internal/external infrastructure VAPT to validate complex security flaws.',
+      },
+      {
         targetId: 'cert-google-cyber',
         sectionId: 'certifications',
         kind: 'certification',
@@ -808,6 +817,36 @@ export const skills: SkillItem[] = [
         subtitle: 'AISSMS IOIT (SPPU)',
         context:
           'Used packet inspection to debug TCP/IP, DNS, and application-layer protocol behavior in Computer Networks.',
+      },
+    ],
+  },
+  {
+    name: 'SQLmap',
+    category: 'Tools',
+    evidence: [
+      {
+        targetId: 'exp-tcs',
+        sectionId: 'experience',
+        kind: 'experience',
+        label: 'Tata Consultancy Services (TCS)',
+        subtitle: 'Injection Testing',
+        context:
+          'Validate and exploit SQL injection vectors across enterprise web applications and FinTech API parameters.',
+      },
+    ],
+  },
+  {
+    name: 'Ffuf & Dirbuster',
+    category: 'Tools',
+    evidence: [
+      {
+        targetId: 'exp-tcs',
+        sectionId: 'experience',
+        kind: 'experience',
+        label: 'Tata Consultancy Services (TCS)',
+        subtitle: 'Fuzzing & Content Discovery',
+        context:
+          'Execute directory brute-forcing, endpoint discovery, and parameter fuzzing across web and API targets.',
       },
     ],
   },

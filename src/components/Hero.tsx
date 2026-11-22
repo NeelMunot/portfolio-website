@@ -1,4 +1,4 @@
-import { ArrowDownRight, Github, Linkedin, Mail, ShieldAlert, Terminal } from 'lucide-react';
+import { ArrowDownRight, Github, Linkedin, Mail, Terminal } from 'lucide-react';
 import profilePhoto from '../assets/Images/profilePhoto.jpg';
 import { profile } from '../data/portfolio';
 
@@ -79,13 +79,6 @@ export function Hero() {
                 fetchPriority="high"
                 className="h-48 w-48 rounded-xl object-cover sm:h-56 sm:w-56"
               />
-              <div className="mt-2.5 flex items-center justify-between rounded-lg bg-[var(--bg-elevated)] px-3 py-2 font-mono text-xs text-[var(--text-secondary)]">
-                <span className="inline-flex items-center gap-1.5">
-                  <ShieldAlert className="h-3.5 w-3.5 text-[var(--accent-cyan)]" aria-hidden="true" />
-                  VAPT · AI Red Team
-                </span>
-                <span className="text-[var(--accent-emerald)]">GCP PCA</span>
-              </div>
             </div>
           </div>
         </div>

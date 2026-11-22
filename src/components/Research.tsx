@@ -1,4 +1,4 @@
-import { BookOpen } from 'lucide-react';
+import { BookOpen, ExternalLink } from 'lucide-react';
 import { researchPapers } from '../data/portfolio';
 import { EvidenceCallout, getEvidenceCardClasses } from './EvidenceCallout';
 
@@ -113,6 +113,18 @@ export function Research({
                       );
                     })}
                   </div>
+
+                  {paper.url && (
+                    <a
+                      href={paper.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[var(--accent-cyan)] no-underline hover:underline"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>Read on IEEE Xplore</span>
+                    </a>
+                  )}
                 </div>
               </article>
             );
