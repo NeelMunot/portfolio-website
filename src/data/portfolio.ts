@@ -23,7 +23,7 @@ export const profile = {
   metrics: [
     { value: 'Top 50', label: 'TCS Hackquest S9 (National)' },
     { value: '1,200+', label: 'Rural Students Onboarded (NGO App)' },
-    { value: '3 Papers', label: 'Springer LNNS (Top 20%), IEEE & Sentinel-2' },
+    { value: '3 Papers', label: 'Springer LNNS (Top 20%), IEEE & 1 In Prep' },
     { value: '8 Certs', label: 'GCP PCA, CEH v12, Anthropic, AWS & Azure' },
   ],
 } as const;
@@ -211,16 +211,15 @@ export const researchPapers: ResearchPaper[] = [
     skills: ['LLM/VLM Fine-Tuning (QLoRA)', 'PyTorch', 'Azure'],
   },
   {
-    id: 'pub-overture',
-    title:
-      'Overture Maps Road Masks Paired with Super-Resolved Sentinel-2 Imagery Across 32 Indian Cities',
-    venue: 'Target: Data in Brief / Remote Sensing',
+    id: 'pub-manuscript',
+    title: 'Manuscript in Preparation',
+    venue: 'Details withheld pending publication',
     status: 'Manuscript in Preparation',
-    authors: ['Neel Sachin Munot & Research Collaborators'],
+    authors: ['Neel Sachin Munot'],
     summary:
-      'Architected an automated data discovery and extraction pipeline generating an open-access 120+ GB, 10-band multispectral dataset (4,306 super-resolved patches at 1m resolution) harmonized with Overture Maps and OpenStreetMap vector masks.',
-    metrics: ['120+ GB Dataset', '4,306 Patches @ 1m', '10-Band Multispectral'],
-    skills: ['Python', 'Machine Learning & GANs'],
+      'Research manuscript currently in preparation. Specific topic, methodology, and results will be shared once published.',
+    metrics: [],
+    skills: [],
   },
 ];
 

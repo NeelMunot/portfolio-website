@@ -1,4 +1,4 @@
-import { BookOpen, ExternalLink } from 'lucide-react';
+import { BookOpen, ExternalLink, Lock } from 'lucide-react';
 import { researchPapers } from '../data/portfolio';
 import { EvidenceCallout, getEvidenceCardClasses } from './EvidenceCallout';
 
@@ -82,50 +82,67 @@ export function Research({
                   </p>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)]">
-                  <div className="flex flex-wrap gap-1.5">
-                    {paper.metrics.map((metric) => (
-                      <span
-                        key={metric}
-                        className="rounded-md bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--text-primary)]"
+                {(paper.metrics.length > 0 ||
+                  paper.skills.length > 0 ||
+                  Boolean(paper.url) ||
+                  paper.status === 'Manuscript in Preparation') && (
+                  <div className="mt-4 border-t border-[var(--border-subtle)] pt-3">
+                    {paper.metrics.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5">
+                        {paper.metrics.map((metric) => (
+                          <span
+                            key={metric}
+                            className="rounded-md bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--text-primary)]"
+                          >
+                            {metric}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    {paper.skills.length > 0 && (
+                      <div className="mt-3 flex flex-wrap gap-1.5">
+                        {paper.skills.map((skill) => {
+                          const isActive = activeSkill === skill;
+                          return (
+                            <button
+                              key={skill}
+                              type="button"
+                              onClick={() => onSelectSkill(skill)}
+                              className={`cursor-pointer rounded-md border px-2 py-0.5 font-mono text-[11px] transition-colors ${
+                                isActive
+                                  ? 'border-[var(--accent-cyan)] bg-[var(--accent-cyan-bg)] text-[var(--accent-cyan)]'
+                                  : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-muted)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                              }`}
+                            >
+                              {skill}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+
+                    {paper.url && (
+                      <a
+                        href={paper.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[var(--accent-cyan)] no-underline hover:underline"
                       >
-                        {metric}
-                      </span>
-                    ))}
-                  </div>
+                        <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Read on IEEE Xplore</span>
+                      </a>
+                    )}
 
-                  <div className="mt-3 flex flex-wrap gap-1.5">
-                    {paper.skills.map((skill) => {
-                      const isActive = activeSkill === skill;
-                      return (
-                        <button
-                          key={skill}
-                          type="button"
-                          onClick={() => onSelectSkill(skill)}
-                          className={`cursor-pointer rounded-md border px-2 py-0.5 font-mono text-[11px] transition-colors ${
-                            isActive
-                              ? 'border-[var(--accent-cyan)] bg-[var(--accent-cyan-bg)] text-[var(--accent-cyan)]'
-                              : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-muted)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
-                          }`}
-                        >
-                          {skill}
-                        </button>
-                      );
-                    })}
+                    {paper.status === 'Manuscript in Preparation' &&
+                      paper.metrics.length === 0 && (
+                        <p className="inline-flex items-center gap-1.5 font-mono text-xs text-[var(--text-muted)]">
+                          <Lock className="h-3.5 w-3.5" aria-hidden="true" />
+                          <span>Under embargo until publication</span>
+                        </p>
+                      )}
                   </div>
-
-                  {paper.url && (
-                    <a
-                      href={paper.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-3 inline-flex items-center gap-1.5 font-mono text-xs font-medium text-[var(--accent-cyan)] no-underline hover:underline"
-                    >
-                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Read on IEEE Xplore</span>
-                    </a>
-                  )}
-                </div>
+                )}
               </article>
             );
           })}

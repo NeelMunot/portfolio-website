@@ -306,15 +306,6 @@ export const skills: SkillItem[] = [
           'Analyzed theoretical foundations of Generative Adversarial Networks (GANs) and implemented core ML pipelines.',
       },
       {
-        targetId: 'pub-overture',
-        sectionId: 'research',
-        kind: 'research',
-        label: 'Sentinel-2 Super-Resolution Dataset',
-        subtitle: 'Manuscript in Preparation',
-        context:
-          'Curated a 120+ GB, 10-band super-resolved (1m) Sentinel-2 dataset paired with Overture Maps vector road masks.',
-      },
-      {
         targetId: 'cert-aws-aif',
         sectionId: 'certifications',
         kind: 'certification',
