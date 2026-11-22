@@ -1,0 +1,125 @@
+import { BookOpen } from 'lucide-react';
+import { researchPapers } from '../data/portfolio';
+import { EvidenceCallout, getEvidenceCardClasses } from './EvidenceCallout';
+
+interface ResearchProps {
+  activeSkill: string | null;
+  matchedIds: Set<string>;
+  pulsingId: string | null;
+  onSelectSkill: (skillName: string) => void;
+}
+
+export function Research({
+  activeSkill,
+  matchedIds,
+  pulsingId,
+  onSelectSkill,
+}: ResearchProps) {
+  return (
+    <section
+      id="research"
+      tabIndex={-1}
+      className="border-b border-[var(--border-subtle)] py-16 sm:py-20"
+    >
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-cyan)]">
+          Peer-Reviewed AI &amp; Multimodal Research
+        </p>
+        <h2 className="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
+          Research Publications
+        </h2>
+
+        <div className="mt-8 grid gap-5 lg:grid-cols-3">
+          {researchPapers.map((paper) => {
+            const isMatched = matchedIds.has(paper.id);
+            const isPulsing = pulsingId === paper.id;
+
+            return (
+              <article
+                key={paper.id}
+                id={paper.id}
+                data-evidence-id={paper.id}
+                className={`${getEvidenceCardClasses(isMatched, isPulsing)} flex flex-col justify-between p-5`}
+              >
+                <div>
+                  <EvidenceCallout activeSkill={activeSkill} targetId={paper.id} />
+
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 rounded-md border border-[var(--accent-violet-border)] bg-[var(--accent-violet-bg)] px-2.5 py-1 font-mono text-[11px] font-medium text-[var(--accent-violet)]">
+                      <BookOpen className="h-3 w-3" aria-hidden="true" />
+                      {paper.status}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-3 text-base font-bold leading-snug text-[var(--text-primary)]">
+                    {paper.title}
+                  </h3>
+
+                  <p className="mt-1.5 font-mono text-xs text-[var(--accent-cyan)]">
+                    {paper.venue}
+                  </p>
+
+                  <p className="mt-2.5 text-xs leading-relaxed text-[var(--text-muted)]">
+                    {paper.authors.map((author, idx) => {
+                      const isSelf = author.includes('Neel');
+                      return (
+                        <span key={author}>
+                          {idx > 0 && ', '}
+                          {isSelf ? (
+                            <strong className="font-semibold text-[var(--text-primary)]">
+                              {author}
+                            </strong>
+                          ) : (
+                            author
+                          )}
+                        </span>
+                      );
+                    })}
+                  </p>
+
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+                    {paper.summary}
+                  </p>
+                </div>
+
+                <div className="mt-4 pt-3 border-t border-[var(--border-subtle)]">
+                  <div className="flex flex-wrap gap-1.5">
+                    {paper.metrics.map((metric) => (
+                      <span
+                        key={metric}
+                        className="rounded-md bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[11px] font-medium text-[var(--text-primary)]"
+                      >
+                        {metric}
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    {paper.skills.map((skill) => {
+                      const isActive = activeSkill === skill;
+                      return (
+                        <button
+                          key={skill}
+                          type="button"
+                          onClick={() => onSelectSkill(skill)}
+                          className={`cursor-pointer rounded-md border px-2 py-0.5 font-mono text-[11px] transition-colors ${
+                            isActive
+                              ? 'border-[var(--accent-cyan)] bg-[var(--accent-cyan-bg)] text-[var(--accent-cyan)]'
+                              : 'border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-muted)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                          }`}
+                        >
+                          {skill}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+}
+
