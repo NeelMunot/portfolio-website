@@ -88,7 +88,10 @@ export interface CertificationItem {
   issuer: string;
   category: 'Security' | 'Cloud' | 'AI';
   dateLabel?: string;
+  pdfUrl?: string;
   verifyUrl?: string;
+  verifyLabel?: string;
+  credentialId?: string;
   skills: string[];
 }
 
