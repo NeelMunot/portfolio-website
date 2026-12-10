@@ -12,12 +12,11 @@ export function Contact() {
                 Get In Touch
               </p>
               <h2 className="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
-                Connect for Security Engineering &amp; AI Research
+                Let’s Connect
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
-                Open to discussions around VAPT, AI Red Teaming, secure-by-design agentic
-                architectures, and MS Computer Science research collaborations. Technical writeups
-                and security notes are published externally on GitHub and Medium.
+                Happy to chat about security engineering, AI research, or Master’s collaborations. I
+                share my technical writeups and security notes separately on GitHub and Medium.
               </p>
             </div>
 

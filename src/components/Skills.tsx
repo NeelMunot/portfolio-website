@@ -45,14 +45,14 @@ export function Skills({ activeSkill, onSelectSkill, onJumpToEvidence }: SkillsP
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[var(--accent-cyan)]">
-              Interactive Proof-of-Skill Matrix
+              Proof-of-Skill Matrix
             </p>
             <h2 className="mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
-              Skills Backed by Verifiable Evidence
+              How I Learned &amp; Applied Each Skill
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
-              Select any skill below to trace every role, research paper, project, certification, or
-              milestone where it was acquired and applied.
+              Pick any skill below to see the exact roles, papers, projects, or certifications
+              behind it.
             </p>
           </div>
 

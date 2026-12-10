@@ -13,18 +13,18 @@ export const profile = {
   shortName: 'Neel Munot',
   handle: 'neel.munot',
   role: 'Information Security Engineer @ TCS',
-  headline: 'Securing Web APIs, Cloud Infrastructure, and Agentic AI Systems',
+  headline: 'Security engineering, cloud architecture, and AI research.',
   objective:
-    'Information Security Engineer conducting VAPT across Web APIs, enterprise networks, and generative AI interfaces—combining offensive AI security with cloud architecture and peer-reviewed AI research toward secure-by-design agentic systems.',
+    'I work as an Information Security Engineer at TCS, testing web applications, APIs, networks, and generative AI interfaces for real-world flaws. Alongside security engineering, I publish applied AI research and am preparing for a Master’s in Computer Science focused on architectural and model-level defenses for agentic AI.',
   email: 'neel1.munot@gmail.com',
   linkedin: 'https://www.linkedin.com/in/neel-munot/',
   github: 'https://github.com/NeelMunot',
-  location: 'India',
+  location: 'Pune, India',
   metrics: [
-    { value: 'Top 50', label: 'TCS Hackquest S9 (National)' },
-    { value: '1,200+', label: 'Rural Students Onboarded (NGO App)' },
-    { value: '3 Papers', label: 'Springer LNNS (Top 20%), IEEE & 1 In Prep' },
-    { value: '8 Certs', label: 'GCP PCA, CEH v12, Anthropic, AWS & Azure' },
+    { value: 'Top 50', label: 'TCS Hackquest Season 9' },
+    { value: '1,200+', label: 'Students on VSS Hostel App' },
+    { value: '3 Papers', label: 'Springer LNNS, IEEE & 1 In Prep' },
+    { value: '8 Certs', label: 'Cloud, Security & AI' },
   ],
 } as const;
 
@@ -37,32 +37,32 @@ export const experiences: ExperienceItem[] = [
     duration: 'Nov 2025 – Present',
     location: 'Pune, India',
     summary:
-      'Lead offensive security engagements across FinTech Web APIs, enterprise networks, and LLM/Chatbot surfaces while building GenAI-augmented VAPT workflows.',
+      'I lead penetration testing across FinTech web applications, APIs, networks, and LLM-based chatbots, while building GenAI tools that speed up our testing and reporting.',
     highlights: [
       {
-        label: 'VAPT & Offensive AI Security',
+        label: 'Web, API, Network & AI Testing',
         detail:
-          'Lead VAPT across FinTech Web APIs, internal/external networks, cloud infrastructure, and generative AI interfaces (LLMs & Chatbots) using Burp Suite, Nessus, Nmap, Nuclei, SQLmap, Ffuf, Dirbuster, and Wireshark against OWASP WSTG and Web/API/LLM Top 10 benchmarks.',
+          'Lead vulnerability assessments and penetration testing across web applications, APIs, internal and external infrastructure, and generative AI interfaces.',
       },
       {
-        label: 'GenAI Offensive Automation',
+        label: 'GenAI-Assisted Workflows',
         detail:
-          'Integrate generative AI models (Gemini Enterprise) into offensive security workflows to automate test case generation, analyze attack outputs, and build custom Google Sheets execution scripts that accelerate factual VAPT reporting.',
+          'Use Gemini Enterprise to generate targeted test cases, track test coverage, analyze attack outputs, and write Google Sheets scripts that streamline factual reporting.',
       },
       {
-        label: 'Vulnerability Management Lifecycle',
+        label: 'End-to-End Vulnerability Management',
         detail:
-          'Serve as security consultant across threat modeling, automated scanning (Nessus), manual exploitation, business impact quantification, and remediation roadmapping.',
+          'Support engagements from threat modeling and Nessus scanning through manual exploitation, impact assessment, and practical remediation planning.',
       },
       {
-        label: 'Stakeholder & Executive Debriefs',
+        label: 'Client Debriefs & Retesting',
         detail:
-          'Conduct structured technical debrief calls with client engineering and executive teams to communicate exploit impact and validate fixes through retesting.',
+          'Walk client engineering and leadership teams through findings on structured debrief calls and verify fixes through follow-up retesting.',
       },
       {
-        label: 'Framework Standardization',
+        label: 'SFTP Testing Standard',
         detail:
-          'Engineered a standardized SFTP server security testing checklist and methodology currently being incorporated into company-wide TCS testing guidelines.',
+          'Created a standardized security testing checklist and methodology for SFTP servers that is under review for company-wide adoption across TCS.',
       },
     ],
     skills: [
@@ -70,20 +70,9 @@ export const experiences: ExperienceItem[] = [
       'AI Red-Teaming',
       'GenAI Test Case Automation',
       'Threat Modeling',
-      'OWASP WSTG',
-      'OWASP Web/API/LLM Top 10',
-      'CIS Benchmark',
       'Burp Suite',
       'Nessus',
-      'Nmap',
-      'Metasploit',
-      'Nuclei',
-      'Postman',
-      'Wireshark',
-      'SQLmap',
-      'Ffuf & Dirbuster',
       'Python',
-      'Bash/Shell Scripting',
     ],
   },
   {
@@ -92,18 +81,22 @@ export const experiences: ExperienceItem[] = [
     organization: 'Automaton AI',
     kind: 'Internship',
     duration: 'Jul 2025 – Sep 2025',
-    secondaryDuration: 'Early Foundation Internship: Sep – Dec 2021',
     location: 'Pune, India',
     summary:
-      'Implemented core machine learning models, studied Generative Adversarial Networks (GANs), and benchmarked algorithmic pipelines on real-world datasets.',
+      'Focused on PyTorch training and inference in Python, wrapping sample vision models behind FastAPI services and Docker containers for reliable local runs.',
     highlights: [
       {
-        label: 'Core ML & Generative Architectures',
+        label: 'PyTorch Workflows',
         detail:
-          'Implemented core machine learning models in Python, analyzed theoretical foundations of Generative Adversarial Networks (GANs), and benchmarked end-to-end algorithmic pipelines.',
+          'Built and ran core PyTorch training and inference pipelines in Python across sample vision tasks.',
+      },
+      {
+        label: 'Containerized Model Serving',
+        detail:
+          'Wrapped vision models behind FastAPI endpoints and packaged them with Docker so local runs stayed reproducible.',
       },
     ],
-    skills: ['Python', 'PyTorch', 'Machine Learning & GANs'],
+    skills: ['Python', 'PyTorch', 'Docker'],
   },
   {
     id: 'exp-darknone',
@@ -113,28 +106,26 @@ export const experiences: ExperienceItem[] = [
     duration: 'Dec 2023 – Feb 2024',
     location: 'Pune, India',
     summary:
-      'Performed live commercial FinTech web application penetration testing, uncovering high-severity access control and PII exposure vulnerabilities.',
+      'Tested live commercial FinTech web applications against OWASP Top 10 risks during a three-month security research internship.',
     highlights: [
       {
         label: 'Critical FinTech PII Disclosure',
         detail:
-          'Discovered and responsibly reported a critical vulnerability in a FinTech company exposing sensitive PII of over 15,000 users, directly strengthening the client security posture.',
+          'Found and responsibly reported a critical flaw in a FinTech client application exposing sensitive personal data of over 15,000 users.',
       },
       {
-        label: 'OWASP Top 10 Web App VAPT',
+        label: 'OWASP Top 10 Audits',
         detail:
-          'Audited commercial FinTech endpoints against OWASP Top 10 vulnerabilities to uncover authentication bypasses, broken access control, and injection vectors.',
+          'Probed live endpoints for authentication bypasses, broken access control, and injection flaws using Burp Suite, Nmap, and Recon-ng.',
       },
       {
-        label: 'Security Tooling & Reporting',
+        label: 'Reporting',
         detail:
-          'Executed offensive testing workflows using Burp Suite, Nmap, and Recon-ng and prepared severity-ranked remediation reports.',
+          'Documented reproducible exploit paths and clear remediation steps in client-facing security reports.',
       },
     ],
     skills: [
       'VAPT (Web, API, LLM)',
-      'RBAC & Access Control',
-      'OWASP WSTG',
       'OWASP Web/API/LLM Top 10',
       'Burp Suite',
       'Nmap',
@@ -149,22 +140,22 @@ export const experiences: ExperienceItem[] = [
     duration: 'May 2023 – Sep 2023',
     location: 'Pune, India',
     summary:
-      'Architected a production mobile backend on Firebase for a subsidized rural student hostel NGO, onboarding 1,200+ students at zero infrastructure cost.',
+      'Led a 7-member team to move a student hostel NGO off paper records onto a production mobile app on Google Play, serving over 1,200 rural students at zero hosting cost.',
     highlights: [
       {
-        label: 'Security & Granular RBAC',
+        label: 'Team & Product Delivery',
         detail:
-          'Architected user authentication and Firestore Security Rules establishing granular Role-Based Access Control (RBAC) to protect sensitive student socio-economic records.',
+          'Coordinated engineering across a 7-person team to ship the production app to Google Play and onboard more than 1,200 underprivileged rural students.',
       },
       {
-        label: 'Zero-Cost Cloud Firestore Architecture',
+        label: 'Zero-Cost Data Design',
         detail:
-          'Designed NoSQL Cloud Firestore schemas and Firebase Storage buckets handling profiles, daily attendance, and document uploads within free-tier quotas.',
+          'Structured Cloud Firestore schemas and Firebase Storage buckets for student profiles, daily attendance, and documents while staying within free-tier quotas.',
       },
       {
-        label: 'Production Delivery (1,200+ Students)',
+        label: 'Access Control & Sync',
         detail:
-          'Collaborated in a 7-member engineering team to replace paper administration with a Google Play Store Flutter app optimized for low-latency sync on budget Android devices.',
+          'Built user authentication with role-based Firestore Security Rules to safeguard sensitive student records, and tuned Flutter sync payloads for budget Android phones.',
       },
     ],
     skills: ['GCP Firebase', 'RBAC & Access Control', 'Threat Modeling'],
@@ -188,8 +179,8 @@ export const researchPapers: ResearchPaper[] = [
       'Subrat K. Acharya (ISRO)',
     ],
     summary:
-      'Co-engineered a 4-part composite loss function (BCE, Dice, Tversky, and Focal Loss) to address severe class imbalance in satellite imagery; evaluated U-Net, Residual U-Net, and Attention U-Net across diverse terrains.',
-    metrics: ['0.976 Accuracy', '0.654 IoU', 'Co-authored with ISRO Scientists'],
+      'Satellite road maps contain far more background pixels than roads. Working alongside researchers from ISRO, we designed a four-part composite loss (combining BCE, Dice, Tversky, and Focal Loss) and benchmarked U-Net, Residual U-Net, and Attention U-Net across varied terrain.',
+    metrics: ['0.976 Accuracy', '0.654 IoU', 'Co-authored with ISRO'],
     skills: ['PyTorch', 'Python'],
   },
   {
@@ -206,8 +197,8 @@ export const researchPapers: ResearchPaper[] = [
       'Dr. Kishor Wagh',
     ],
     summary:
-      'Fine-tuned state-of-the-art Vision-Language Models (Qwen2-VL, Florence-2, PaliGemma-2) using QLoRA/LoRA on annotated chart datasets and evaluated multimodal reasoning with ROUGE, BLEU, and BERT scores on Kaggle and Azure infrastructure.',
-    metrics: ['Qwen2-VL · Florence-2 · PaliGemma-2', 'QLoRA / LoRA', 'Azure & Kaggle'],
+      'We fine-tuned three open vision-language models—Qwen2-VL, Florence-2, and PaliGemma-2—using QLoRA and LoRA on annotated chart datasets, then compared how well they interpret visual data using ROUGE, BLEU, and BERT scores.',
+    metrics: ['Qwen2-VL · Florence-2 · PaliGemma-2', 'QLoRA / LoRA', 'Published in IEEE Xplore'],
     skills: ['LLM/VLM Fine-Tuning (QLoRA)', 'PyTorch', 'Azure'],
   },
   {
@@ -227,43 +218,41 @@ export const projects: ProjectItem[] = [
   {
     id: 'proj-aiaas',
     title: 'AI-as-a-Service Platform (AIaaS)',
-    subtitle: 'Enterprise Cloud Marketplace & Autonomous Agentic Deployment Pipeline',
-    badge: 'Final Year Capstone',
+    subtitle: 'Automated Model Packaging & Kubernetes Deployment Pipeline',
+    badge: 'Final Year Project',
     summary:
-      'Architected a multi-service cloud marketplace where uploaded ML models are ingested, containerized autonomously via AutoGen + Gemini 1.5 Flash agents, and deployed to Azure Kubernetes Service (AKS) in under 10 minutes.',
+      'My final-year capstone project: a cloud platform that takes an uploaded ML model, writes its Dockerfile via AutoGen agents, and deploys it to Azure Kubernetes Service in under 10 minutes.',
     architectureHighlights: [
       {
-        heading: 'Core Backend & Dual Ingestion (Individual Contribution)',
+        heading: 'Dual Ingestion Backend (Individual Contribution)',
         detail:
-          'Built high-throughput FastAPI RESTful endpoints for model ingestion, integrated FAISS Vector Databases, and implemented dual-ingestion pipelines (PDF parsing + dynamic web scraping) for grounded contextual retrieval.',
+          'Built the FastAPI ingestion endpoints and paired them with FAISS vector storage so the platform could retrieve grounded context from both PDFs and web URLs.',
       },
       {
-        heading: 'Agentic Orchestration & AKS Deployment',
+        heading: 'Agentic Packaging & AKS Rollout',
         detail:
-          'Integrated AutoGen multi-agent workflows enhanced with Gemini 1.5 Flash to dynamically synthesize Dockerfiles, containerize model weights, and orchestrate AKS deployments in <10 minutes (87% success rate).',
+          'Used AutoGen multi-agent workflows to generate Dockerfiles dynamically, containerize uploaded model weights, and ship them to Azure Kubernetes Service in under 10 minutes (87% deployment success rate).',
       },
       {
-        heading: 'API Gateway & Event-Driven Streaming',
+        heading: 'API Routing & Live Progress',
         detail:
-          'Implemented secure API routing with Fastify, Redis-backed token/subscription caching with Firestore fallback, and real-time task progress streaming via Server-Sent Events (SSE) and webhooks.',
+          'Implemented Fastify API routing alongside Server-Sent Events (SSE) and webhooks so users could follow deployment progress in real time.',
       },
       {
-        heading: 'Monetization & Fault Tolerance',
+        heading: 'Usage Billing',
         detail:
-          'Integrated Cashfree Sandbox token billing and demonstrated high-availability container failovers under emergency cloud-credit exhaustion during evaluations.',
+          'Integrated Cashfree Sandbox to meter and bill token consumption across deployed models.',
       },
     ],
     technologies: [
       'FastAPI',
-      'AutoGen',
-      'Gemini 1.5 Flash',
       'FAISS',
+      'AutoGen',
       'Docker',
       'Azure AKS',
       'Fastify',
-      'Redis',
-      'Firestore',
       'SSE',
+      'Cashfree Sandbox',
     ],
     skills: [
       'Multi-Agent Workflows (AutoGen)',
@@ -271,9 +260,6 @@ export const projects: ProjectItem[] = [
       'Docker',
       'Kubernetes',
       'Azure',
-      'GCP Firebase',
-      'CI/CD',
-      'Postman',
       'Python',
     ],
     links: [],
@@ -281,20 +267,20 @@ export const projects: ProjectItem[] = [
   {
     id: 'proj-rag',
     title: 'RAG-Based Intelligent Chatbot',
-    subtitle: 'Modular Context-Aware Retrieval Pipeline with LlamaIndex & Gemini',
-    badge: 'Production Demo',
+    subtitle: 'Modular Question-Answering Pipeline with LlamaIndex & Gemini',
+    badge: 'Live Demo',
     summary:
-      'Built a Retrieval-Augmented Generation (RAG) chatbot leveraging LlamaIndex and Google Gemini over a custom vector store built from scraped domain data, paired with a React.js interface and automated CI/CD.',
+      'A modular question-answering chatbot built with LlamaIndex, Google Gemini, Python REST APIs, and React so new domain documents can be indexed and queried cleanly.',
     architectureHighlights: [
       {
-        heading: 'Vector Indexing & Grounded Retrieval',
+        heading: 'Vector Indexing & Retrieval',
         detail:
-          'Constructed a modular document ingestion and text vectorization pipeline with LlamaIndex so domain-specific knowledge bases can be swapped or expanded cleanly.',
+          'Built a modular ingestion and vectorization pipeline in LlamaIndex so domain-specific knowledge bases can be swapped without rewriting the app.',
       },
       {
-        heading: 'Full-Stack Delivery & CI/CD',
+        heading: 'Frontend & Automated Delivery',
         detail:
-          'Connected a React.js frontend to Python REST APIs and automated deployment workflows via GitHub Actions and Netlify.',
+          'Connected a React interface to Python REST endpoints and automated builds and deployments through GitHub Actions and Netlify.',
       },
     ],
     technologies: ['React.js', 'Python', 'REST APIs', 'LlamaIndex', 'Google Gemini', 'GitHub Actions'],
@@ -313,17 +299,17 @@ export const projects: ProjectItem[] = [
     subtitle: 'Open-Source Python Scripts & Verified Google Cloud Badges',
     badge: 'Code & Cloud Labs',
     summary:
-      'Foundational automation utilities in Python alongside hands-on Google Cloud security lab credentials covering cloud network hardening and IAM posture.',
+      'Early open-source Python automation scripts on GitHub paired with hands-on Google Cloud security lab credentials.',
     architectureHighlights: [
       {
         heading: 'Python Automation Utilities',
         detail:
-          'Published standalone Python utilities including Battery Full Alert and algorithmic mini-projects on GitHub.',
+          'Published standalone Python utilities on GitHub, including a battery-alert desktop script and foundational algorithmic projects.',
       },
       {
         heading: 'GCP Cloud Security Fundamentals',
         detail:
-          'Completed hands-on Google Cloud Security Fundamentals labs verified through Credly.',
+          'Completed practical Google Cloud Security Fundamentals labs verified via Credly.',
       },
     ],
     technologies: ['Python', 'Google Cloud Platform', 'IAM & Cloud Security'],
@@ -445,7 +431,7 @@ export const certifications: CertificationItem[] = [
     credentialId: 'c090feb1fc9c47c1b5408a2093d53a96',
     verifyUrl: 'https://aws.amazon.com/verification',
     verifyLabel: 'Verify on AWS',
-    skills: ['LLM/VLM Fine-Tuning (QLoRA)', 'Machine Learning & GANs'],
+    skills: ['LLM/VLM Fine-Tuning (QLoRA)', 'RAG'],
   },
   {
     id: 'cert-az900',
@@ -481,35 +467,35 @@ export const achievements: AchievementItem[] = [
     title: 'TCS Hackquest Season 9',
     metric: 'Top 50 Nationally',
     detail:
-      'Ranked within the Top 50 nationally in the final round of the flagship Cybersecurity Contest organized by TCS.',
+      'Finished in the top 50 nationwide in the final round of TCS’s annual cybersecurity contest.',
   },
   {
     id: 'ach-sftp',
-    title: 'Enterprise Security Standardization',
+    title: 'Company-Wide SFTP Security Methodology',
     metric: 'TCS Guideline Review',
     detail:
-      'Developed proprietary SFTP security testing methodology currently under review for integration into TCS company-wide standard testing guidelines.',
+      'Authored a dedicated SFTP security testing methodology currently under review for inclusion in TCS standard testing guidelines.',
   },
   {
     id: 'ach-decodex',
     title: 'DecodeX 24-Hour Hackathon Finalist',
     metric: 'Feb 2025 · Mumbai',
     detail:
-      'Competed and completed the 24-hour development hackathon at N. L. Dalmia Institute of Management Studies and Research.',
+      'Reached the finals and built a working product in 24 hours at N. L. Dalmia Institute of Management Studies and Research.',
   },
   {
     id: 'ach-sih',
-    title: '3-Time Smart India Hackathon (SIH) College Finalist',
+    title: '3-Time Smart India Hackathon College Finalist',
     metric: '3 Consecutive Years',
     detail:
-      'Selected three consecutive years (2nd through 4th year) to represent AISSMS IOIT in India’s premier national hackathon.',
+      'Selected three years in a row (2nd through 4th year) to represent AISSMS IOIT at India’s national hackathon.',
   },
   {
     id: 'ach-vss',
-    title: 'Scaled Community Impact',
+    title: 'Zero-Cost NGO Rollout',
     metric: '1,200+ Rural Students',
     detail:
-      'Led digital transformation for Vidhyarthi Sahayyak Samiti, shipping a Google Play Store mobile platform with zero infrastructure spend.',
+      'Transitioned Vidhyarthi Sahayyak Samiti from paper administration to a live Google Play Store app with zero infrastructure spend.',
   },
 ];
 
@@ -519,7 +505,8 @@ export const leadership: LeadershipItem[] = [
     role: 'Batch / Group Representative & Cohort Communication Lead',
     organization: 'TCS Initial Learning Program (ILP)',
     period: 'Nov 2025 – Feb 2026',
-    detail: 'Served as Batch/Group Representative and cohort communication lead during the 4-month Initial Learning Program in Trivandrum.',
+    detail:
+      'Represented my batch and coordinated cohort communications during the four-month Initial Learning Program in Trivandrum.',
   },
   {
     id: 'lead-ieee',
@@ -527,7 +514,7 @@ export const leadership: LeadershipItem[] = [
     organization: 'IEEE Student Branch, AISSMS IOIT',
     period: '2024 – 2025',
     detail:
-      'Directed departmental student branch activities, organized technical seminars, and led peer placement mentorship initiatives.',
+      'Coordinated departmental student branch events, technical seminars, and peer placement mentorship sessions.',
   },
   {
     id: 'lead-cesa',
@@ -535,7 +522,7 @@ export const leadership: LeadershipItem[] = [
     organization: 'CESA (Computer Engineering Student Association), AISSMS IOIT',
     period: '2022 – 2025',
     detail:
-      'Managed departmental technical symposiums, hackathon logistics, and student project allocations across 3 consecutive academic years.',
+      'Helped run technical symposiums, hackathon logistics, and student project allocations across three academic years.',
   },
 ];
 
@@ -546,7 +533,7 @@ export const education: EducationItem[] = [
     institution: 'AISSMS Institute of Information Technology (Savitribai Phule Pune University)',
     score: 'CGPA: 8.40 / 10.0',
     period: '2021 – 2025',
-    notes: 'Core coursework in Operating Systems, Computer Networks, Databases, Java, C++, and Systems Security.',
+    notes: 'Core coursework in Operating Systems, Computer Networks, Databases, Java, and C++.',
   },
   {
     id: 'edu-hsc',
@@ -563,4 +550,3 @@ export const education: EducationItem[] = [
     period: '2019',
   },
 ];
-

@@ -63,17 +63,6 @@ export function Projects({
                   <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                     {project.summary}
                   </p>
-
-                  <div className="mt-4 flex flex-wrap gap-1.5">
-                    {project.technologies.map((tech) => (
-                      <span
-                        key={tech}
-                        className="rounded-md bg-[var(--bg-elevated)] px-2 py-0.5 font-mono text-[11px] text-[var(--text-secondary)]"
-                      >
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
                 </div>
 
                 <div className="mt-5 space-y-3 border-t border-[var(--border-subtle)] pt-4">
@@ -103,7 +92,7 @@ export function Projects({
                       onClick={() => setSelectedProject(project)}
                       className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-elevated)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)] transition-colors hover:border-[var(--accent-cyan)] hover:text-[var(--accent-cyan)]"
                     >
-                      <span>View Architecture &amp; Details</span>
+                      <span>Read Details</span>
                     </button>
 
                     {project.links.map((link) => (

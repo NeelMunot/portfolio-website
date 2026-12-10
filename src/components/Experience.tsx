@@ -75,8 +75,8 @@ export function Experience({
               Work Experience &amp; Internships
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-[var(--text-secondary)] sm:text-base">
-              Select any role to expand responsibilities, security disclosures, and linked skill
-              tags.
+              Click any role to expand what I worked on, or pick a skill tag to jump to related
+              evidence.
             </p>
           </div>
 

@@ -22,7 +22,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Information Security Engineer',
         context:
-          'Lead VAPT across FinTech Web APIs, internal/external network infrastructure, and generative AI interfaces (LLMs & Chatbots).',
+          'Lead penetration tests across FinTech web apps, APIs, networks, and LLM-backed chatbots.',
       },
       {
         targetId: 'exp-darknone',
@@ -31,7 +31,7 @@ export const skills: SkillItem[] = [
         label: 'Darknone Global Private Limited',
         subtitle: 'Security Researcher Intern',
         context:
-          'Conducted commercial Web App VAPT for FinTech clients, discovering a critical vulnerability exposing PII of 15,000+ users.',
+          'Tested commercial FinTech web apps and reported a critical vulnerability exposing sensitive PII of 15,000+ users.',
       },
       {
         targetId: 'ach-hackquest',
@@ -40,7 +40,7 @@ export const skills: SkillItem[] = [
         label: 'TCS Hackquest Season 9',
         subtitle: 'Top 50 Nationally',
         context:
-          'Applied hands-on offensive exploitation and vulnerability analysis under competitive national CTF-style assessment conditions.',
+          'Ranked in the national top 50 during hands-on offensive exploitation and security challenges.',
       },
       {
         targetId: 'cert-ceh',
@@ -49,7 +49,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Formalized penetration testing methodology across reconnaissance, enumeration, web exploitation, and post-exploitation.',
+          'Covers structured penetration testing from reconnaissance and enumeration through exploitation and reporting.',
       },
     ],
   },
@@ -64,7 +64,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Offensive AI Security',
         context:
-          'Perform prompt injection, guardrail bypass, and adversarial testing across production LLMs and enterprise chatbot interfaces.',
+          'Test enterprise LLM and chatbot deployments for prompt injection, guardrail bypasses, and unsafe tool behavior.',
       },
       {
         targetId: 'cert-ccao',
@@ -73,7 +73,7 @@ export const skills: SkillItem[] = [
         label: 'Claude Certified Associate Foundations',
         subtitle: 'Anthropic (CCAO-F)',
         context:
-          'Grounded understanding of LLM capabilities, failure modes, alignment boundaries, and safe model deployment.',
+          'Covers LLM capabilities, failure modes, and alignment boundaries in production deployments.',
       },
       {
         targetId: 'cert-ccdv',
@@ -82,7 +82,7 @@ export const skills: SkillItem[] = [
         label: 'Claude Certified Developer Foundations',
         subtitle: 'Anthropic (CCDV-F)',
         context:
-          'Applied prompt engineering, tool-use security boundaries, and structured evaluation of agentic LLM behavior.',
+          'Covers prompt structure, tool-use boundaries, and evaluating agentic LLM behavior safely.',
       },
     ],
   },
@@ -95,9 +95,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Vulnerability Management Lifecycle',
+        subtitle: 'Vulnerability Management',
         context:
-          'Execute threat modeling prior to automated/manual testing to prioritize high-impact attack paths and business risk.',
+          'Map trust boundaries and likely attack paths before running automated scans and manual testing.',
       },
       {
         targetId: 'exp-vss',
@@ -106,7 +106,7 @@ export const skills: SkillItem[] = [
         label: 'Vidhyarthi Sahayyak Samiti (NGO)',
         subtitle: 'Backend & Cloud Architecture Lead',
         context:
-          'Modeled data access threats for sensitive student socio-economic records before designing Firestore RBAC Security Rules.',
+          'Evaluated access risks around sensitive student records before writing Firestore RBAC rules.',
       },
       {
         targetId: 'cert-google-cyber',
@@ -115,7 +115,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cybersecurity Professional Certificate',
         subtitle: 'Google',
         context:
-          'Trained in asset risk identification, attack surface analysis, and defensive security controls.',
+          'Trained in asset risk identification, attack surface mapping, and defensive controls.',
       },
     ],
   },
@@ -128,9 +128,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Offensive Workflow Automation',
+        subtitle: 'Gemini Enterprise & Reporting',
         context:
-          'Integrate generative AI models to synthesize targeted VAPT test cases, triage attack outputs, and automate reporting scripts.',
+          'Use Gemini Enterprise to generate custom test cases, track test coverage, interpret outputs, and build reporting scripts.',
       },
       {
         targetId: 'cert-ccdv',
@@ -139,7 +139,7 @@ export const skills: SkillItem[] = [
         label: 'Claude Certified Developer Foundations',
         subtitle: 'Anthropic (CCDV-F)',
         context:
-          'Applied structured LLM prompting and tool-calling patterns for reliable workflow automation.',
+          'Applies structured prompting and tool calling for reliable automation.',
       },
     ],
   },
@@ -154,16 +154,16 @@ export const skills: SkillItem[] = [
         label: 'Vidhyarthi Sahayyak Samiti (NGO)',
         subtitle: 'Firestore Security Rules',
         context:
-          'Engineered authentication and granular Firestore RBAC rules safeguarding records for 1,200+ rural students.',
+          'Built role-based authentication and Firestore Security Rules protecting records for 1,200+ students.',
       },
       {
         targetId: 'exp-darknone',
         sectionId: 'experience',
         kind: 'experience',
         label: 'Darknone Global Private Limited',
-        subtitle: 'Broken Access Control Audits',
+        subtitle: 'Access Control Testing',
         context:
-          'Tested FinTech applications for authorization flaws, authentication bypasses, and horizontal/vertical privilege escalation.',
+          'Audited FinTech endpoints for broken access control, privilege escalation, and authentication bypasses.',
       },
       {
         targetId: 'cert-gcp-pca',
@@ -172,7 +172,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Professional Cloud Architect',
         subtitle: 'Google Cloud (GCP PCA)',
         context:
-          'Validated enterprise IAM design, least-privilege service accounts, and multi-project security boundaries.',
+          'Covers enterprise IAM design, least-privilege service accounts, and project-level security boundaries.',
       },
     ],
   },
@@ -187,18 +187,18 @@ export const skills: SkillItem[] = [
         sectionId: 'projects',
         kind: 'project',
         label: 'AI-as-a-Service Platform (AIaaS)',
-        subtitle: 'FAISS Dual-Ingestion Pipeline',
+        subtitle: 'FAISS Dual Ingestion',
         context:
-          'Integrated FAISS vector databases with dual PDF parsing and dynamic web scraping pipelines for grounded retrieval.',
+          'Built FAISS-backed retrieval pipelines ingesting both PDFs and web URLs for grounded context.',
       },
       {
         targetId: 'proj-rag',
         sectionId: 'projects',
         kind: 'project',
         label: 'RAG-Based Intelligent Chatbot',
-        subtitle: 'LlamaIndex + Google Gemini',
+        subtitle: 'LlamaIndex + Gemini',
         context:
-          'Built a modular vector store and Retrieval-Augmented Generation architecture deployed with React.js and Python APIs.',
+          'Built a modular vector store and document retrieval flow powering a React and Python chatbot.',
       },
       {
         targetId: 'cert-ccdv',
@@ -207,7 +207,16 @@ export const skills: SkillItem[] = [
         label: 'Claude Certified Developer Foundations',
         subtitle: 'Anthropic (CCDV-F)',
         context:
-          'Validated retrieval grounding, context management, and hallucination-mitigation patterns.',
+          'Covers retrieval grounding, context management, and reducing hallucinations.',
+      },
+      {
+        targetId: 'cert-aws-aif',
+        sectionId: 'certifications',
+        kind: 'certification',
+        label: 'AWS Certified AI Practitioner',
+        subtitle: 'Amazon Web Services (AIF)',
+        context:
+          'Covers choosing between RAG and fine-tuning alongside foundation model evaluation.',
       },
     ],
   },
@@ -222,7 +231,7 @@ export const skills: SkillItem[] = [
         label: '2025 IEEE InC4 VLM Research Paper',
         subtitle: 'Published in IEEE Xplore',
         context:
-          'Fine-tuned Qwen2-VL, Florence-2, and PaliGemma-2 using QLoRA/LoRA on chart datasets and evaluated with ROUGE, BLEU, and BERT scores.',
+          'Fine-tuned Qwen2-VL, Florence-2, and PaliGemma-2 with QLoRA and LoRA on chart interpretation benchmarks.',
       },
       {
         targetId: 'cert-aws-aif',
@@ -231,7 +240,7 @@ export const skills: SkillItem[] = [
         label: 'AWS Certified AI Practitioner',
         subtitle: 'Amazon Web Services (AIF)',
         context:
-          'Validated foundation model adaptation trade-offs, fine-tuning vs. RAG selection, and evaluation metrics.',
+          'Covers parameter-efficient model adaptation trade-offs and evaluation metrics.',
       },
     ],
   },
@@ -244,9 +253,9 @@ export const skills: SkillItem[] = [
         sectionId: 'projects',
         kind: 'project',
         label: 'AI-as-a-Service Platform (AIaaS)',
-        subtitle: 'Autonomous Containerization & AKS',
+        subtitle: 'Autonomous AKS Deployment',
         context:
-          'Orchestrated AutoGen + Gemini 1.5 Flash agents to dynamically synthesize Dockerfiles and deploy model weights to AKS (<10 min, 87% success).',
+          'Built an AutoGen workflow that writes Dockerfiles, packages uploaded model weights, and deploys to AKS in under 10 minutes (87% success).',
       },
       {
         targetId: 'cert-ccdv',
@@ -255,7 +264,7 @@ export const skills: SkillItem[] = [
         label: 'Claude Certified Developer Foundations',
         subtitle: 'Anthropic (CCDV-F)',
         context:
-          'Designed multi-step agentic tool loops and deterministic state handoffs.',
+          'Covers multi-step agent loops and reliable tool handoffs.',
       },
     ],
   },
@@ -270,7 +279,7 @@ export const skills: SkillItem[] = [
         label: 'ICAIN 2026 Springer LNNS Paper',
         subtitle: 'Accepted — Top 20% (with ISRO)',
         context:
-          'Trained U-Net, Residual U-Net, and Attention U-Net with a custom 4-part composite loss (0.976 accuracy, 0.654 IoU).',
+          'Trained U-Net, Residual U-Net, and Attention U-Net with a four-part composite loss (0.976 accuracy, 0.654 IoU).',
       },
       {
         targetId: 'pub-vlm',
@@ -279,7 +288,7 @@ export const skills: SkillItem[] = [
         label: '2025 IEEE InC4 VLM Research Paper',
         subtitle: 'Published in IEEE Xplore',
         context:
-          'Executed QLoRA/LoRA fine-tuning and evaluation pipelines across multimodal Vision-Language Models.',
+          'Ran QLoRA fine-tuning and evaluation pipelines across multimodal vision-language models.',
       },
       {
         targetId: 'exp-automaton',
@@ -288,31 +297,7 @@ export const skills: SkillItem[] = [
         label: 'Automaton AI',
         subtitle: 'Machine Learning Intern',
         context:
-          'Implemented and benchmarked deep learning pipelines and GAN architectures on real-world datasets.',
-      },
-    ],
-  },
-  {
-    name: 'Machine Learning & GANs',
-    category: 'AI & LLMs',
-    evidence: [
-      {
-        targetId: 'exp-automaton',
-        sectionId: 'experience',
-        kind: 'experience',
-        label: 'Automaton AI',
-        subtitle: 'Machine Learning Intern',
-        context:
-          'Analyzed theoretical foundations of Generative Adversarial Networks (GANs) and implemented core ML pipelines.',
-      },
-      {
-        targetId: 'cert-aws-aif',
-        sectionId: 'certifications',
-        kind: 'certification',
-        label: 'AWS Certified AI Practitioner',
-        subtitle: 'Amazon Web Services (AIF)',
-        context:
-          'Certified across supervised/unsupervised ML fundamentals, generative AI, and responsible AI practices.',
+          'Worked with core PyTorch training and inference loops on sample vision models before serving them via FastAPI.',
       },
     ],
   },
@@ -329,7 +314,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Professional Cloud Architect',
         subtitle: 'Google Cloud (GCP PCA)',
         context:
-          'Designed secure, scalable, and compliant cloud architectures across GCP compute, networking, and IAM.',
+          'Covers designing secure, scalable architectures across GCP compute, networking, and IAM.',
       },
       {
         targetId: 'cert-gcp-ace',
@@ -338,7 +323,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Associate Cloud Engineer',
         subtitle: 'Google Cloud (GCP ACE)',
         context:
-          'Verified hands-on deployment, monitoring, and access management on Google Cloud Platform.',
+          'Covers deploying, monitoring, and managing access for workloads on Google Cloud.',
       },
       {
         targetId: 'proj-utilities',
@@ -347,7 +332,7 @@ export const skills: SkillItem[] = [
         label: 'Python & Cloud Security Labs',
         subtitle: 'Credly Cloud Security Fundamentals',
         context:
-          'Completed practical GCP network hardening, compute load balancing, and cloud security labs.',
+          'Completed hands-on labs in GCP network hardening and IAM posture.',
       },
     ],
   },
@@ -360,18 +345,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Vidhyarthi Sahayyak Samiti (NGO)',
-        subtitle: '1,200+ Users · Zero Infra Spend',
+        subtitle: '1,200+ Students · Free Tier',
         context:
-          'Designed Cloud Firestore schemas, Firebase Storage buckets, Auth, and RBAC Security Rules for production NGO operations.',
-      },
-      {
-        targetId: 'proj-aiaas',
-        sectionId: 'projects',
-        kind: 'project',
-        label: 'AI-as-a-Service Platform (AIaaS)',
-        subtitle: 'Resilient Subscription Fallback',
-        context:
-          'Integrated Firestore as the durable fallback persistence layer alongside Redis token/subscription caching.',
+          'Designed Firestore collections, Storage buckets, authentication, and RBAC rules for a production hostel app.',
       },
     ],
   },
@@ -386,7 +362,7 @@ export const skills: SkillItem[] = [
         label: 'AI-as-a-Service Platform (AIaaS)',
         subtitle: 'Azure Kubernetes Service (AKS)',
         context:
-          'Automated containerization and deployment of model microservices directly to Azure Kubernetes Service.',
+          'Automated container builds and deployments of ML microservices to Azure Kubernetes Service.',
       },
       {
         targetId: 'pub-vlm',
@@ -395,7 +371,7 @@ export const skills: SkillItem[] = [
         label: '2025 IEEE InC4 VLM Research Paper',
         subtitle: 'Published in IEEE Xplore',
         context:
-          'Trained and evaluated fine-tuned Vision-Language Models using Azure GPU compute infrastructure.',
+          'Trained and evaluated fine-tuned vision-language models using Azure compute alongside Kaggle.',
       },
       {
         targetId: 'cert-az900',
@@ -404,7 +380,7 @@ export const skills: SkillItem[] = [
         label: 'Microsoft Certified: Azure Fundamentals',
         subtitle: 'Microsoft (AZ-900)',
         context:
-          'Validated Azure compute, networking, identity, and cloud security governance concepts.',
+          'Covers core Azure compute, networking, identity, and governance services.',
       },
     ],
   },
@@ -419,7 +395,16 @@ export const skills: SkillItem[] = [
         label: 'AI-as-a-Service Platform (AIaaS)',
         subtitle: 'Dynamic Dockerfile Synthesis',
         context:
-          'Built agentic pipelines that generate Dockerfiles dynamically, containerize uploaded ML weights, and handle HA container failover.',
+          'Automated Dockerfile generation and containerization of uploaded ML model weights before AKS deployment.',
+      },
+      {
+        targetId: 'exp-automaton',
+        sectionId: 'experience',
+        kind: 'experience',
+        label: 'Automaton AI',
+        subtitle: 'Machine Learning Intern',
+        context:
+          'Containerized FastAPI-wrapped vision models with Docker for reproducible local inference runs.',
       },
       {
         targetId: 'cert-gcp-ace',
@@ -428,7 +413,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Associate Cloud Engineer',
         subtitle: 'Google Cloud (GCP ACE)',
         context:
-          'Validated container packaging, Artifact Registry workflows, and containerized workload deployment.',
+          'Covers container packaging, registry workflows, and running containerized workloads.',
       },
     ],
   },
@@ -443,7 +428,7 @@ export const skills: SkillItem[] = [
         label: 'AI-as-a-Service Platform (AIaaS)',
         subtitle: 'Azure Kubernetes Service (AKS)',
         context:
-          'Orchestrated automated microservice rollouts and emergency cloud-credit failover across AKS clusters.',
+          'Orchestrated automated microservice deployments onto Azure Kubernetes Service clusters.',
       },
       {
         targetId: 'cert-gcp-pca',
@@ -452,7 +437,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Professional Cloud Architect',
         subtitle: 'Google Cloud (GCP PCA)',
         context:
-          'Architected resilient container orchestration topologies, autoscaling policies, and cluster security controls.',
+          'Covers cluster architecture, autoscaling policies, and Kubernetes workload isolation.',
       },
     ],
   },
@@ -467,7 +452,7 @@ export const skills: SkillItem[] = [
         label: 'AI-as-a-Service Platform (AIaaS)',
         subtitle: 'Automated Build & Rollout',
         context:
-          'Streamlined automated container builds, SSE deployment telemetry, and webhook-driven release workflows.',
+          'Automated container builds and streamed deployment progress via SSE and webhooks.',
       },
       {
         targetId: 'proj-rag',
@@ -476,7 +461,7 @@ export const skills: SkillItem[] = [
         label: 'RAG-Based Intelligent Chatbot',
         subtitle: 'GitHub Actions & Netlify',
         context:
-          'Automated build, validation, and production deployment pipelines via GitHub Actions.',
+          'Automated build checks and production deployments through GitHub Actions.',
       },
       {
         targetId: 'cert-gcp-pca',
@@ -485,7 +470,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Professional Cloud Architect',
         subtitle: 'Google Cloud (GCP PCA)',
         context:
-          'Applied DevSecOps CI/CD pipeline design, artifact verification, and zero-downtime rollout patterns.',
+          'Covers CI/CD pipeline security, artifact verification, and staged rollouts.',
       },
     ],
   },
@@ -500,18 +485,18 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Enterprise Web & API VAPT',
+        subtitle: 'Web & API VAPT',
         context:
-          'Execute structured web application assessments adhering strictly to OWASP Web Security Testing Guide controls.',
+          'Follow OWASP Web Security Testing Guide controls across enterprise web and API assessments.',
       },
       {
         targetId: 'exp-darknone',
         sectionId: 'experience',
         kind: 'experience',
         label: 'Darknone Global Private Limited',
-        subtitle: 'FinTech Application Audits',
+        subtitle: 'FinTech Audits',
         context:
-          'Followed systematic WSTG checklists for session management, authentication, and authorization testing.',
+          'Used structured testing checklists for authentication, session handling, and authorization flaws.',
       },
       {
         targetId: 'cert-ceh',
@@ -520,7 +505,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Reinforced structured web vulnerability verification and standardized reporting workflows.',
+          'Reinforced repeatable web vulnerability testing and reporting standards.',
       },
     ],
   },
@@ -533,9 +518,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Web, API & LLM Security Testing',
+        subtitle: 'Web, API & LLM Testing',
         context:
-          'Test FinTech APIs and GenAI chatbots against OWASP Web, API Security, and LLM Top 10 risk categories.',
+          'Assess web apps, APIs, and chatbot interfaces against OWASP Web, API, and LLM Top 10 risks.',
       },
       {
         targetId: 'exp-darknone',
@@ -544,7 +529,7 @@ export const skills: SkillItem[] = [
         label: 'Darknone Global Private Limited',
         subtitle: 'Security Researcher Intern',
         context:
-          'Identified broken access control and sensitive PII exposure across live commercial FinTech endpoints.',
+          'Uncovered broken access control and sensitive PII exposure across live FinTech endpoints.',
       },
       {
         targetId: 'cert-google-cyber',
@@ -553,7 +538,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cybersecurity Professional Certificate',
         subtitle: 'Google',
         context:
-          'Established foundational vulnerability classification and OWASP mitigation patterns.',
+          'Covers common vulnerability classes and practical remediation controls.',
       },
     ],
   },
@@ -568,16 +553,16 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Infrastructure Hardening',
         context:
-          'Assess internal/external network and server configurations against CIS hardening benchmarks.',
+          'Review network and server configurations against CIS hardening baselines.',
       },
       {
         targetId: 'ach-sftp',
         sectionId: 'achievements',
         kind: 'achievement',
-        label: 'Enterprise SFTP Security Methodology',
-        subtitle: 'TCS Standard Guidelines Review',
+        label: 'Company-Wide SFTP Security Methodology',
+        subtitle: 'TCS Guideline Review',
         context:
-          'Engineered a standardized SFTP server security checklist aligned with industry configuration baselines.',
+          'Built a standardized SFTP server security checklist aligned with configuration baselines.',
       },
       {
         targetId: 'cert-gcp-pca',
@@ -586,7 +571,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cloud Professional Cloud Architect',
         subtitle: 'Google Cloud (GCP PCA)',
         context:
-          'Applied CIS Foundation Benchmarks for cloud IAM, logging, VPC networking, and workload isolation.',
+          'Applies CIS cloud benchmarks for IAM, logging, VPC networking, and workload isolation.',
       },
     ],
   },
@@ -601,9 +586,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Manual API & Web Exploitation',
+        subtitle: 'Manual Web & API Testing',
         context:
-          'Intercept, fuzz, and manually exploit Web API, session, and LLM gateway vulnerabilities.',
+          'Intercept, fuzz, and manually exploit web application, API, and LLM endpoint vulnerabilities.',
       },
       {
         targetId: 'exp-darknone',
@@ -612,7 +597,7 @@ export const skills: SkillItem[] = [
         label: 'Darknone Global Private Limited',
         subtitle: 'FinTech PII Discovery',
         context:
-          'Used Burp Suite Repeater/Intruder to uncover broken access controls exposing 15,000+ user PII records.',
+          'Used Burp Suite to identify broken access controls exposing sensitive PII of 15,000+ users.',
       },
       {
         targetId: 'cert-ceh',
@@ -621,7 +606,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Completed practical proxy interception, parameter tampering, and web vulnerability labs.',
+          'Practiced proxy interception, parameter manipulation, and web exploitation labs.',
       },
     ],
   },
@@ -634,18 +619,18 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Vulnerability Management',
+        subtitle: 'Vulnerability Scanning',
         context:
-          'Run credentialed/uncredentialed Nessus scans across enterprise infrastructure, validating findings manually.',
+          'Run automated Nessus scans across infrastructure and manually verify reported findings to filter false positives.',
       },
       {
         targetId: 'ach-sftp',
         sectionId: 'achievements',
         kind: 'achievement',
-        label: 'Enterprise SFTP Security Methodology',
+        label: 'Company-Wide SFTP Security Methodology',
         subtitle: 'Standardized Testing',
         context:
-          'Combined automated scanner baselines with manual SFTP cipher, auth, and chroot verification.',
+          'Paired automated scanner checks with manual SFTP cipher, auth, and chroot verification.',
       },
     ],
   },
@@ -660,7 +645,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Network Enumeration',
         context:
-          'Perform host discovery, service fingerprinting, and NSE script enumeration on internal and external networks.',
+          'Map exposed hosts, services, and NSE findings during internal and external network assessments.',
       },
       {
         targetId: 'exp-darknone',
@@ -669,7 +654,7 @@ export const skills: SkillItem[] = [
         label: 'Darknone Global Private Limited',
         subtitle: 'Attack Surface Mapping',
         context:
-          'Mapped exposed FinTech ports and service versions during reconnaissance.',
+          'Enumerated open FinTech ports and service versions during reconnaissance.',
       },
       {
         targetId: 'cert-ceh',
@@ -678,7 +663,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Mastered stealth scanning, firewall evasion flags, and NSE vulnerability scripts.',
+          'Covers port scanning techniques, service fingerprinting, and NSE scripts.',
       },
     ],
   },
@@ -693,7 +678,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Exploit Validation',
         context:
-          'Validate exploitability and business impact of network and service vulnerabilities during manual VAPT.',
+          'Confirm whether discovered network and service weaknesses are genuinely exploitable.',
       },
       {
         targetId: 'cert-ceh',
@@ -702,7 +687,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Trained in exploit module selection, payload delivery, and controlled post-exploitation.',
+          'Covers exploit module usage, payload handling, and controlled post-exploitation.',
       },
     ],
   },
@@ -715,9 +700,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Template-Driven Testing',
+        subtitle: 'Template Scanning',
         context:
-          'Execute fast CVE, misconfiguration, and exposed-endpoint sweeps across large web and API attack surfaces.',
+          'Run fast CVE and misconfiguration sweeps across large web and API surfaces.',
       },
       {
         targetId: 'ach-hackquest',
@@ -726,7 +711,7 @@ export const skills: SkillItem[] = [
         label: 'TCS Hackquest Season 9',
         subtitle: 'Top 50 Nationally',
         context:
-          'Accelerated rapid endpoint triage and misconfiguration discovery during timed security competitions.',
+          'Used for quick endpoint triage during timed security challenges.',
       },
     ],
   },
@@ -741,7 +726,7 @@ export const skills: SkillItem[] = [
         label: 'Darknone Global Private Limited',
         subtitle: 'OSINT & Reconnaissance',
         context:
-          'Automated passive reconnaissance, subdomain discovery, and exposed asset correlation for FinTech audits.',
+          'Mapped subdomains and publicly exposed assets prior to active testing.',
       },
       {
         targetId: 'cert-ceh',
@@ -750,7 +735,7 @@ export const skills: SkillItem[] = [
         label: 'Certified Ethical Hacker (CEH) v12',
         subtitle: 'EC-Council',
         context:
-          'Applied modular OSINT reconnaissance workflows prior to active engagement.',
+          'Covers modular passive reconnaissance workflows.',
       },
     ],
   },
@@ -765,16 +750,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'API Security Testing',
         context:
-          'Inspect REST/GraphQL collections, replay auth tokens, and probe business-logic & IDOR flaws in FinTech APIs.',
-      },
-      {
-        targetId: 'proj-aiaas',
-        sectionId: 'projects',
-        kind: 'project',
-        label: 'AI-as-a-Service Platform (AIaaS)',
-        subtitle: 'FastAPI & Fastify Testing',
-        context:
-          'Validated high-throughput FastAPI ingestion routes, Fastify API gateway endpoints, and SSE event flows.',
+          'Inspect API collections, replay auth tokens, and probe business-logic and IDOR flaws.',
       },
     ],
   },
@@ -787,9 +763,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Enterprise Traffic Inspection',
+        subtitle: 'Traffic Inspection',
         context:
-          'Inspect network packets and protocol exchanges during internal/external infrastructure VAPT to validate complex security flaws.',
+          'Inspect packet captures during network assessments to verify protocol-level flaws.',
       },
       {
         targetId: 'cert-google-cyber',
@@ -798,7 +774,7 @@ export const skills: SkillItem[] = [
         label: 'Google Cybersecurity Professional Certificate',
         subtitle: 'Google',
         context:
-          'Analyzed packet captures, TLS/HTTP anomalies, and suspicious network flows during incident response labs.',
+          'Analyzed packet captures and anomalous network traffic during security labs.',
       },
       {
         targetId: 'edu-be',
@@ -807,7 +783,7 @@ export const skills: SkillItem[] = [
         label: 'B.E. Computer Engineering',
         subtitle: 'AISSMS IOIT (SPPU)',
         context:
-          'Used packet inspection to debug TCP/IP, DNS, and application-layer protocol behavior in Computer Networks.',
+          'Used packet inspection to study TCP/IP, DNS, and application-layer protocols.',
       },
     ],
   },
@@ -822,7 +798,7 @@ export const skills: SkillItem[] = [
         label: 'Tata Consultancy Services (TCS)',
         subtitle: 'Injection Testing',
         context:
-          'Validate and exploit SQL injection vectors across enterprise web applications and FinTech API parameters.',
+          'Confirm and safely demonstrate SQL injection impact across web and API parameters.',
       },
     ],
   },
@@ -835,9 +811,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Fuzzing & Content Discovery',
+        subtitle: 'Fuzzing & Discovery',
         context:
-          'Execute directory brute-forcing, endpoint discovery, and parameter fuzzing across web and API targets.',
+          'Discover hidden directories, endpoints, and parameter anomalies during web assessments.',
       },
     ],
   },
@@ -852,9 +828,9 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Automated VAPT & GenAI Scripting',
+        subtitle: 'VAPT & Reporting Scripts',
         context:
-          'Built Python automation scripts for GenAI test-case generation, exploit output parsing, and VAPT reporting.',
+          'Write automation scripts for GenAI test generation, output parsing, and VAPT reporting.',
       },
       {
         targetId: 'proj-aiaas',
@@ -863,7 +839,7 @@ export const skills: SkillItem[] = [
         label: 'AI-as-a-Service Platform (AIaaS)',
         subtitle: 'FastAPI, FAISS & AutoGen',
         context:
-          'Developed high-throughput FastAPI ingestion services, FAISS retrieval, and AutoGen orchestration in Python.',
+          'Built the FastAPI ingestion backend, FAISS retrieval pipeline, and AutoGen orchestration.',
       },
       {
         targetId: 'pub-deepglobe',
@@ -872,7 +848,7 @@ export const skills: SkillItem[] = [
         label: 'ICAIN 2026 Springer LNNS Paper',
         subtitle: 'Accepted — Top 20% (with ISRO)',
         context:
-          'Engineered PyTorch training pipelines and custom composite loss functions for satellite road segmentation.',
+          'Built PyTorch training pipelines and the four-part composite loss for road segmentation.',
       },
       {
         targetId: 'exp-automaton',
@@ -881,7 +857,7 @@ export const skills: SkillItem[] = [
         label: 'Automaton AI',
         subtitle: 'Machine Learning Intern',
         context:
-          'Implemented core machine learning algorithms and GAN evaluation pipelines in Python.',
+          'Ran PyTorch training/inference workflows and exposed sample vision models via FastAPI.',
       },
       {
         targetId: 'proj-rag',
@@ -890,7 +866,7 @@ export const skills: SkillItem[] = [
         label: 'RAG-Based Intelligent Chatbot',
         subtitle: 'LlamaIndex REST Backend',
         context:
-          'Built Python REST APIs powering vector indexing and Gemini-backed retrieval.',
+          'Built Python REST endpoints powering document indexing and Gemini-backed answers.',
       },
       {
         targetId: 'proj-utilities',
@@ -899,7 +875,7 @@ export const skills: SkillItem[] = [
         label: 'Python Utilities & Cloud Security Labs',
         subtitle: 'Open-Source Utilities',
         context:
-          'Published standalone Python automation utilities on GitHub.',
+          'Published standalone Python automation scripts on GitHub.',
       },
     ],
   },
@@ -912,18 +888,18 @@ export const skills: SkillItem[] = [
         sectionId: 'experience',
         kind: 'experience',
         label: 'Tata Consultancy Services (TCS)',
-        subtitle: 'Recon & Scanner Chaining',
+        subtitle: 'Tool Chaining',
         context:
-          'Automated CLI security tool pipelines, log triage, and network enumeration tasks in Linux shells.',
+          'Chain CLI security scanners, parse logs, and automate Linux enumeration steps.',
       },
       {
         targetId: 'ach-sftp',
         sectionId: 'achievements',
         kind: 'achievement',
-        label: 'Enterprise SFTP Security Methodology',
-        subtitle: 'Server Verification Scripts',
+        label: 'Company-Wide SFTP Security Methodology',
+        subtitle: 'Verification Scripts',
         context:
-          'Scripted reproducible SSH/SFTP cipher, permission, and hardening checks.',
+          'Scripted repeatable SSH/SFTP cipher, permission, and configuration checks.',
       },
       {
         targetId: 'edu-be',
@@ -932,7 +908,7 @@ export const skills: SkillItem[] = [
         label: 'B.E. Computer Engineering',
         subtitle: 'AISSMS IOIT (SPPU)',
         context:
-          'Developed Linux systems administration and shell automation skills across OS and Systems lab coursework.',
+          'Built shell scripting and Linux administration fundamentals in OS coursework.',
       },
     ],
   },
@@ -947,7 +923,7 @@ export const skills: SkillItem[] = [
         label: 'B.E. Computer Engineering',
         subtitle: 'AISSMS IOIT (SPPU · CGPA 8.40)',
         context:
-          'Applied object-oriented architecture, concurrency, and data structures in core engineering coursework.',
+          'Applied object-oriented design and data structures throughout engineering coursework.',
       },
     ],
   },
@@ -962,11 +938,10 @@ export const skills: SkillItem[] = [
         label: 'B.E. Computer Engineering',
         subtitle: 'AISSMS IOIT (SPPU · CGPA 8.40)',
         context:
-          'Implemented low-level algorithms, memory management, and competitive problem solving in C++.',
+          'Practiced core algorithms, memory management, and problem solving in C++.',
       },
     ],
   },
 ];
 
 export const skillMap = new Map<string, SkillItem>(skills.map((s) => [s.name, s]));
-
