@@ -1,7 +1,23 @@
 import { useEffect, useState, type SyntheticEvent } from 'react';
-import { Briefcase, Calendar, CheckCircle2, ChevronRight, ChevronsUpDown, MapPin } from 'lucide-react';
+import {
+  Briefcase,
+  Calendar,
+  CheckCircle2,
+  ChevronRight,
+  ChevronsUpDown,
+  ExternalLink,
+  FileText,
+  MapPin,
+} from 'lucide-react';
 import { experiences } from '../data/portfolio';
+import { DetailDialog } from './DetailDialog';
 import { EvidenceCallout, getEvidenceCardClasses } from './EvidenceCallout';
+
+interface SelectedDoc {
+  title: string;
+  subtitle: string;
+  url: string;
+}
 
 interface ExperienceProps {
   activeSkill: string | null;
@@ -17,6 +33,7 @@ export function Experience({
   onSelectSkill,
 }: ExperienceProps) {
   const [openIds, setOpenIds] = useState<Set<string>>(() => new Set());
+  const [selectedDoc, setSelectedDoc] = useState<SelectedDoc | null>(null);
 
   const allExpanded = experiences.length > 0 && openIds.size === experiences.length;
 
@@ -195,12 +212,61 @@ export function Experience({
                       );
                     })}
                   </div>
+
+                  {exp.documentUrl && (
+                    <div className="mt-4 border-t border-[var(--border-subtle)] pt-3">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setSelectedDoc({
+                            title: `${exp.organization} — ${exp.documentLabel ?? 'Certificate'}`,
+                            subtitle: `${exp.role} · ${exp.duration}`,
+                            url: exp.documentUrl!,
+                          })
+                        }
+                        className="inline-flex cursor-pointer items-center gap-1.5 font-mono text-xs font-medium text-[var(--accent-cyan)] hover:underline"
+                      >
+                        <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>View {exp.documentLabel ?? 'Certificate'}</span>
+                      </button>
+                    </div>
+                  )}
                 </div>
               </details>
             );
           })}
         </div>
       </div>
+
+      <DetailDialog
+        isOpen={selectedDoc !== null}
+        onClose={() => setSelectedDoc(null)}
+        title={selectedDoc?.title ?? ''}
+        subtitle={selectedDoc?.subtitle}
+      >
+        {selectedDoc && (
+          <div className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-elevated)]/60 px-3.5 py-2.5">
+              <span className="font-mono text-xs text-[var(--text-muted)]">Document Preview</span>
+              <a
+                href={encodeURI(selectedDoc.url)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 py-1.5 font-mono text-xs font-medium text-[var(--text-primary)] no-underline transition-colors hover:border-[var(--accent-cyan)] hover:text-[var(--accent-cyan)]"
+              >
+                <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Open PDF in New Tab</span>
+              </a>
+            </div>
+
+            <iframe
+              title={`${selectedDoc.title} PDF`}
+              src={encodeURI(selectedDoc.url)}
+              className="h-[62vh] w-full rounded-xl border border-[var(--border-subtle)] bg-white"
+            />
+          </div>
+        )}
+      </DetailDialog>
     </section>
   );
 }

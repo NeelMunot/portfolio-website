@@ -43,6 +43,8 @@ export interface ExperienceItem {
     detail: string;
   }[];
   skills: string[];
+  documentUrl?: string;
+  documentLabel?: string;
 }
 
 export interface ResearchPaper {
@@ -51,6 +53,8 @@ export interface ResearchPaper {
   venue: string;
   status: 'Accepted — Top 20%' | 'Published — IEEE Xplore' | 'Manuscript in Preparation';
   url?: string;
+  documentUrl?: string;
+  documentLabel?: string;
   authors: string[];
   summary: string;
   metrics: string[];

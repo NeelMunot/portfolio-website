@@ -131,6 +131,8 @@ export const experiences: ExperienceItem[] = [
       'Nmap',
       'Recon-ng',
     ],
+    documentUrl: '/documents/Completion Certificate Xcoode.pdf',
+    documentLabel: 'Completion Certificate',
   },
   {
     id: 'exp-vss',
@@ -182,6 +184,8 @@ export const researchPapers: ResearchPaper[] = [
       'Satellite road maps contain far more background pixels than roads. Working alongside researchers from ISRO, we designed a four-part composite loss (combining BCE, Dice, Tversky, and Focal Loss) and benchmarked U-Net, Residual U-Net, and Attention U-Net across varied terrain.',
     metrics: ['0.976 Accuracy', '0.654 IoU', 'Co-authored with ISRO'],
     skills: ['PyTorch', 'Python'],
+    documentUrl: '/documents/ISRO Paper 1 Certficate.pdf',
+    documentLabel: 'Presentation Certificate',
   },
   {
     id: 'pub-vlm',
